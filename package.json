@@ -4,7 +4,7 @@
   "description": "",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -12,8 +12,14 @@
     "dev": "vite-node index.ts"
   },
   "devDependencies": {
+    "@prisma/client": "^7.10.1",
     "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "prisma": "^7.10.1",
     "typescript": "^7.1.2",
     "vite-node": "^6.0.0"
+  },
+  "dependencies": {
+    "argon2": "^0.45.3"
   }
 }
