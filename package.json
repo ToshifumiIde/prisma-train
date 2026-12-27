@@ -9,7 +9,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "typecheck": "tsc --noEmit",
-    "dev": "vite-node index.ts"
+    "dev": "vite-node index.ts",
+    "format:fix": "prisma format"
   },
   "devDependencies": {
     "@prisma/client": "^7.10.1",
