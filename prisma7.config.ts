@@ -9,6 +9,7 @@ export default defineConfig({
     path: "prisma/migrations",
   },
   datasource: {
+    // Prisma ClientがDBに接続するための環境変数
     url: env("DATABASE_URL"),
   },
 });
