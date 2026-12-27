@@ -7,8 +7,10 @@ export default defineConfig({
   schema: "prisma/schema.prisma",
   migrations: {
     path: "prisma/migrations",
+    seed: "vite-node prisma/seed.ts",
   },
   datasource: {
+    // Prisma ClientがDBに接続するための環境変数
     url: env("DATABASE_URL"),
   },
 });

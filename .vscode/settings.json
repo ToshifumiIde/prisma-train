@@ -2,6 +2,7 @@
   // フォーマッターの設定
   //
   // PrismaのスキーマファイルはフォーマッターとしてPrism.prismaを指定
+  "editor.formatOnSave": true,
   "[prisma]": {
     "editor.defaultFormatter": "Prisma.prisma"
   },

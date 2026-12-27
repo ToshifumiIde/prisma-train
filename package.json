@@ -9,7 +9,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "typecheck": "tsc --noEmit",
-    "dev": "vite-node index.ts"
+    "dev": "vite-node index.ts",
+    "format:fix": "prisma format",
+    "lint": "prisma validate"
   },
   "devDependencies": {
     "@prisma/client": "^7.10.1",
@@ -20,6 +22,7 @@
     "vite-node": "^6.0.0"
   },
   "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
     "argon2": "^0.45.3"
   }
 }
