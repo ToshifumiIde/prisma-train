@@ -1,7 +1,12 @@
-import { PrismaClient, Role } from "@prisma/client";
+import "dotenv/config";
+import { PrismaPg } from "@prisma/adapter-pg";
 import * as argon2 from "argon2";
+import { PrismaClient, Role } from "../generated/prisma/client.js";
 
-const prisma = new PrismaClient();
+const adapter = new PrismaPg({
+  connectionString: process.env["DATABASE_URL"]!,
+});
+const prisma = new PrismaClient({ adapter });
 
 async function main() {
   // Clear existing data
