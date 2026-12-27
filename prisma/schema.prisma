@@ -13,13 +13,13 @@ datasource db {
 }
 
 model User {
-  id       Int     @id @default(autoincrement())
-  email    String  @unique
+  id       Int      @id @default(autoincrement())
+  email    String   @unique
   name     String?
   password String
-
-  posts   Post[]
-  profile Profile?
+  role     Role     @default(USER)
+  posts    Post[]
+  profile  Profile?
 }
 
 model Profile {
@@ -44,4 +44,9 @@ model Tag {
   id    Int    @id @default(autoincrement())
   name  String
   posts Post[]
+}
+
+enum Role {
+  USER
+  ADMIN
 }
