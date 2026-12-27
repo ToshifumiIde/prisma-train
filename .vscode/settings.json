@@ -9,5 +9,8 @@
   // 使用するTypeScriptのバージョンを指定
   //
   // TypeScriptのバージョンとして、プロジェクトのnode_modulesディレクトリにインストールされたものを使用
-  "typescript.tsdk": "node_modules/typescript/lib"
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "json.schemaDownload.trustedDomains": {
+    "https://supabase.com/schemas/": true
+  }
 }
