@@ -371,10 +371,17 @@ async function main() {
 }
 
 main()
-  .catch((e) => {
+  .catch(async (e) => {
     console.error(e);
+    await prisma.$disconnect();
     process.exit(1);
   })
   .finally(async () => {
+    // コネクションプール（DB接続）の切断
     await prisma.$disconnect();
   });
+
+// コネクションプールが確立されるのは、最初のawait prisma.posts.deleteMany()を実行したタイミング
+// ここでコネクションプールが確立され、最初のDB接続の1本目が確立される
+// awaitしないと実行されない
+// コネクションプールの作成とDB接続の確立は別
